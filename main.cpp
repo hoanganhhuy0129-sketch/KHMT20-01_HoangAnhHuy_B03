@@ -31,7 +31,7 @@ int main() {
             traCuuBac();
             break;
         case 0:
-            cout << "Thoat chuong trinh" << endl;
+            cout << "Tam biet." << endl;
             break;
         default:
             cout << "Lua chon khong hop le" << endl;
